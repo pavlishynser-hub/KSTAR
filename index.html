@@ -1,0 +1,1082 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- Primary Meta Tags -->
+    <title>KSTAR Energy Storage Solutions | Smart ESS for Homes & Businesses</title>
+    <meta name="title" content="KSTAR Energy Storage Solutions | Smart ESS for Homes & Businesses">
+    <meta name="description" content="Reduce energy costs, protect your operations, and gain energy independence with intelligent battery storage systems. AI-powered calculator for instant sizing.">
+    <meta name="keywords" content="energy storage, ESS, battery storage, KSTAR, solar battery, backup power, peak shaving, energy independence">
+    <meta name="robots" content="index, follow">
+    
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="KSTAR Energy Storage Solutions">
+    <meta property="og:description" content="Smart energy storage for homes and businesses. Calculate your optimal system with AI.">
+    <meta property="og:image" content="images/og-image.jpg">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚡</text></svg>">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Styles -->
+    <link rel="stylesheet" href="styles.css">
+    
+    <!-- Schema.org -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "name": "KSTAR Energy Storage",
+        "description": "Smart energy storage solutions for residential and commercial applications",
+        "url": "https://kstar-ess.com"
+    }
+    </script>
+</head>
+<body>
+    <!-- Preloader -->
+    <div class="preloader" id="preloader">
+        <div class="preloader-content">
+            <div class="preloader-icon">⚡</div>
+            <div class="preloader-text">KSTAR</div>
+            <div class="preloader-bar"><div class="preloader-progress"></div></div>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header class="header" id="header">
+        <div class="container">
+            <a href="#" class="logo">
+                <span class="logo-icon">⚡</span>
+                <span class="logo-text">KSTAR</span>
+            </a>
+            
+            <nav class="nav" id="nav">
+                <a href="#how-it-works" class="nav-link">How It Works</a>
+                <a href="#solutions" class="nav-link">Solutions</a>
+                <a href="#calculator" class="nav-link">Calculator</a>
+                <a href="#cases" class="nav-link">Case Studies</a>
+                <a href="#faq" class="nav-link">FAQ</a>
+                <a href="#contact" class="nav-cta">Get Proposal</a>
+            </nav>
+            
+            <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero-bg">
+            <div class="hero-gradient"></div>
+            <div class="hero-grid"></div>
+            <div class="hero-particles" id="particles"></div>
+        </div>
+        
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-badge animate-on-scroll">
+                    <span class="badge-icon">🔋</span>
+                    <span>Next-Gen Energy Storage</span>
+                </div>
+                
+                <h1 class="hero-title animate-on-scroll">
+                    Smart Energy Storage<br>
+                    <span class="gradient-text">For Homes & Businesses</span>
+                </h1>
+                
+                <p class="hero-subtitle animate-on-scroll">
+                    Reduce energy costs, protect your operations, and gain energy independence 
+                    with intelligent battery systems powered by KSTAR technology.
+                </p>
+                
+                <div class="hero-actions animate-on-scroll">
+                    <a href="#calculator" class="btn btn-primary">
+                        <span class="btn-icon">🧮</span>
+                        Calculate Your Solution
+                    </a>
+                    <a href="#contact" class="btn btn-outline">
+                        <span class="btn-icon">📋</span>
+                        Get a Proposal
+                    </a>
+                </div>
+                
+                <div class="hero-stats animate-on-scroll">
+                    <div class="stat">
+                        <span class="stat-value">500+</span>
+                        <span class="stat-label">Projects Delivered</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-value">50MW+</span>
+                        <span class="stat-label">Total Capacity</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-value">99.9%</span>
+                        <span class="stat-label">System Uptime</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="hero-visual animate-on-scroll">
+                <div class="ess-diagram">
+                    <div class="diagram-node solar">
+                        <div class="node-icon">☀️</div>
+                        <div class="node-label">Solar</div>
+                        <div class="node-flow"></div>
+                    </div>
+                    <div class="diagram-node grid">
+                        <div class="node-icon">🔌</div>
+                        <div class="node-label">Grid</div>
+                        <div class="node-flow"></div>
+                    </div>
+                    <div class="diagram-center">
+                        <div class="ess-unit">
+                            <div class="ess-icon">🔋</div>
+                            <div class="ess-label">ESS</div>
+                            <div class="ess-status">
+                                <span class="status-dot active"></span>
+                                <span>Charging</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="diagram-node home">
+                        <div class="node-icon">🏠</div>
+                        <div class="node-label">Loads</div>
+                        <div class="node-flow reverse"></div>
+                    </div>
+                    <div class="diagram-node generator">
+                        <div class="node-icon">⚙️</div>
+                        <div class="node-label">Generator</div>
+                        <div class="node-flow"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="hero-scroll">
+            <span>Scroll to explore</span>
+            <div class="scroll-line"></div>
+        </div>
+    </section>
+
+    <!-- How It Works -->
+    <section class="section how-it-works" id="how-it-works">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge animate-on-scroll">Technology</span>
+                <h2 class="section-title animate-on-scroll">How It Works</h2>
+                <p class="section-subtitle animate-on-scroll">
+                    Intelligent energy management that automatically optimizes your power consumption
+                </p>
+            </div>
+            
+            <div class="hiw-grid">
+                <!-- Energy Sources -->
+                <div class="hiw-card animate-on-scroll">
+                    <div class="hiw-icon">
+                        <div class="icon-bg"></div>
+                        <span>⚡</span>
+                    </div>
+                    <h3>Energy Sources</h3>
+                    <p>The system integrates multiple power sources: utility grid, solar panels, and backup generators. Smart switching ensures uninterrupted power supply.</p>
+                    <ul class="hiw-features">
+                        <li>Grid connection</li>
+                        <li>Solar integration</li>
+                        <li>Generator backup</li>
+                    </ul>
+                </div>
+                
+                <!-- ESS Core -->
+                <div class="hiw-card featured animate-on-scroll">
+                    <div class="hiw-icon">
+                        <div class="icon-bg"></div>
+                        <span>🔋</span>
+                    </div>
+                    <h3>ESS Core Unit</h3>
+                    <p>Battery modules + Power Conversion System (PCS). Stores energy when it's cheap, releases it when you need it most.</p>
+                    <ul class="hiw-features">
+                        <li>LFP Battery Modules</li>
+                        <li>Bidirectional Inverter</li>
+                        <li>Thermal Management</li>
+                    </ul>
+                    <div class="hiw-badge">Core Component</div>
+                </div>
+                
+                <!-- EMS Brain -->
+                <div class="hiw-card animate-on-scroll">
+                    <div class="hiw-icon">
+                        <div class="icon-bg"></div>
+                        <span>🧠</span>
+                    </div>
+                    <h3>EMS — The Brain</h3>
+                    <p>Energy Management System monitors, analyzes, and controls the entire installation. AI-powered decisions for maximum efficiency.</p>
+                    <ul class="hiw-features">
+                        <li>Real-time monitoring</li>
+                        <li>Load forecasting</li>
+                        <li>Automated optimization</li>
+                    </ul>
+                </div>
+                
+                <!-- STS Switch -->
+                <div class="hiw-card animate-on-scroll">
+                    <div class="hiw-icon">
+                        <div class="icon-bg"></div>
+                        <span>🔀</span>
+                    </div>
+                    <h3>STS — Instant Switch</h3>
+                    <p>Static Transfer Switch provides millisecond-level changeover between power sources. Zero downtime, zero interruption.</p>
+                    <ul class="hiw-features">
+                        <li>&lt;10ms switching</li>
+                        <li>Automatic failover</li>
+                        <li>Seamless transition</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="hiw-bottom animate-on-scroll">
+                <div class="hiw-highlight">
+                    <div class="highlight-icon">💡</div>
+                    <p><strong>The system automatically decides</strong> when to charge, discharge, and protect your loads — based on tariffs, consumption patterns, and your goals.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Solutions Section -->
+    <section class="section solutions" id="solutions">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge animate-on-scroll">Solutions</span>
+                <h2 class="section-title animate-on-scroll">Choose Your Solution</h2>
+                <p class="section-subtitle animate-on-scroll">
+                    Tailored energy storage systems for every scale
+                </p>
+            </div>
+            
+            <!-- Solution Toggle -->
+            <div class="solution-toggle animate-on-scroll">
+                <button class="toggle-btn active" data-target="residential">
+                    <span class="toggle-icon">🏠</span>
+                    <span class="toggle-text">For Home & Small Business</span>
+                </button>
+                <button class="toggle-btn" data-target="commercial">
+                    <span class="toggle-icon">🏭</span>
+                    <span class="toggle-text">For Commercial & Industrial</span>
+                </button>
+            </div>
+            
+            <!-- Residential Content -->
+            <div class="solution-content active" id="residential-content">
+                <div class="solution-grid">
+                    <div class="solution-info animate-on-scroll">
+                        <h3>Residential Energy Storage</h3>
+                        <p>Perfect for homes, apartments, and small businesses looking to reduce electricity bills and ensure backup power during outages.</p>
+                        
+                        <div class="solution-benefits">
+                            <div class="benefit">
+                                <div class="benefit-icon">💰</div>
+                                <div class="benefit-text">
+                                    <h4>Lower Energy Bills</h4>
+                                    <p>Store cheap night-time electricity, use it during peak hours</p>
+                                </div>
+                            </div>
+                            <div class="benefit">
+                                <div class="benefit-icon">🔒</div>
+                                <div class="benefit-text">
+                                    <h4>Backup Protection</h4>
+                                    <p>Keep critical appliances running during power outages</p>
+                                </div>
+                            </div>
+                            <div class="benefit">
+                                <div class="benefit-icon">☀️</div>
+                                <div class="benefit-text">
+                                    <h4>Solar Optimization</h4>
+                                    <p>Maximize self-consumption of your solar generation</p>
+                                </div>
+                            </div>
+                            <div class="benefit">
+                                <div class="benefit-icon">🌿</div>
+                                <div class="benefit-text">
+                                    <h4>Green Energy</h4>
+                                    <p>Reduce carbon footprint with clean stored energy</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="solution-specs">
+                            <h4>Typical System Specs</h4>
+                            <div class="specs-grid">
+                                <div class="spec">
+                                    <span class="spec-value">5-20</span>
+                                    <span class="spec-unit">kWh</span>
+                                    <span class="spec-label">Battery Capacity</span>
+                                </div>
+                                <div class="spec">
+                                    <span class="spec-value">3-10</span>
+                                    <span class="spec-unit">kW</span>
+                                    <span class="spec-label">Inverter Power</span>
+                                </div>
+                                <div class="spec">
+                                    <span class="spec-value">4-12</span>
+                                    <span class="spec-unit">hours</span>
+                                    <span class="spec-label">Backup Time</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="solution-visual animate-on-scroll">
+                        <div class="visual-card residential-visual">
+                            <div class="visual-house">
+                                <div class="house-roof">🏠</div>
+                                <div class="solar-panel">☀️</div>
+                            </div>
+                            <div class="visual-ess">
+                                <div class="ess-box">
+                                    <span class="ess-icon-small">🔋</span>
+                                    <div class="ess-capacity">
+                                        <div class="capacity-bar" style="width: 75%"></div>
+                                    </div>
+                                    <span class="ess-percent">75%</span>
+                                </div>
+                            </div>
+                            <div class="visual-stats">
+                                <div class="v-stat">
+                                    <span class="v-stat-label">Daily Savings</span>
+                                    <span class="v-stat-value">~$5-15</span>
+                                </div>
+                                <div class="v-stat">
+                                    <span class="v-stat-label">ROI Period</span>
+                                    <span class="v-stat-value">5-7 years</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Commercial Content -->
+            <div class="solution-content" id="commercial-content">
+                <div class="solution-grid">
+                    <div class="solution-info animate-on-scroll">
+                        <h3>Commercial & Industrial ESS</h3>
+                        <p>Scalable solutions for factories, warehouses, shopping centers, and office buildings. Maximize savings through peak shaving and demand management.</p>
+                        
+                        <div class="solution-benefits">
+                            <div class="benefit">
+                                <div class="benefit-icon">📉</div>
+                                <div class="benefit-text">
+                                    <h4>Peak Shaving</h4>
+                                    <p>Reduce demand charges by cutting peak consumption</p>
+                                </div>
+                            </div>
+                            <div class="benefit">
+                                <div class="benefit-icon">💹</div>
+                                <div class="benefit-text">
+                                    <h4>Energy Arbitrage</h4>
+                                    <p>Buy low, use high — profit from tariff differentials</p>
+                                </div>
+                            </div>
+                            <div class="benefit">
+                                <div class="benefit-icon">🏭</div>
+                                <div class="benefit-text">
+                                    <h4>UPS Function</h4>
+                                    <p>Protect critical production lines and equipment</p>
+                                </div>
+                            </div>
+                            <div class="benefit">
+                                <div class="benefit-icon">📊</div>
+                                <div class="benefit-text">
+                                    <h4>Grid Services</h4>
+                                    <p>Participate in demand response and earn revenue</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="solution-specs">
+                            <h4>Typical System Specs</h4>
+                            <div class="specs-grid">
+                                <div class="spec">
+                                    <span class="spec-value">100-2000</span>
+                                    <span class="spec-unit">kWh</span>
+                                    <span class="spec-label">Battery Capacity</span>
+                                </div>
+                                <div class="spec">
+                                    <span class="spec-value">50-500</span>
+                                    <span class="spec-unit">kW</span>
+                                    <span class="spec-label">Inverter Power</span>
+                                </div>
+                                <div class="spec">
+                                    <span class="spec-value">2-8</span>
+                                    <span class="spec-unit">hours</span>
+                                    <span class="spec-label">Backup Time</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="solution-visual animate-on-scroll">
+                        <div class="visual-card commercial-visual">
+                            <div class="visual-factory">
+                                <div class="factory-icon">🏭</div>
+                            </div>
+                            <div class="visual-ess-rack">
+                                <div class="ess-module">🔋</div>
+                                <div class="ess-module">🔋</div>
+                                <div class="ess-module">🔋</div>
+                            </div>
+                            <div class="visual-stats">
+                                <div class="v-stat">
+                                    <span class="v-stat-label">Annual Savings</span>
+                                    <span class="v-stat-value">$20-100k</span>
+                                </div>
+                                <div class="v-stat">
+                                    <span class="v-stat-label">ROI Period</span>
+                                    <span class="v-stat-value">4-6 years</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- AI Calculator Section -->
+    <section class="section calculator" id="calculator">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge animate-on-scroll">AI-Powered</span>
+                <h2 class="section-title animate-on-scroll">Calculate Your Solution</h2>
+                <p class="section-subtitle animate-on-scroll">
+                    Get instant AI-powered sizing and ROI estimation for your energy storage system
+                </p>
+            </div>
+            
+            <div class="calculator-wrapper animate-on-scroll">
+                <!-- Calculator Type Toggle -->
+                <div class="calc-toggle">
+                    <button class="calc-toggle-btn active" data-calc="residential">
+                        <span>🏠</span> Residential
+                    </button>
+                    <button class="calc-toggle-btn" data-calc="commercial">
+                        <span>🏭</span> Commercial
+                    </button>
+                </div>
+                
+                <div class="calculator-container">
+                    <!-- Residential Calculator -->
+                    <form class="calc-form active" id="residential-calc">
+                        <div class="calc-section">
+                            <h4>📊 Energy Profile</h4>
+                            <div class="calc-grid">
+                                <div class="calc-field">
+                                    <label for="res-consumption">Average Daily Consumption</label>
+                                    <div class="input-group">
+                                        <input type="number" id="res-consumption" placeholder="e.g., 30" min="1" max="500" required>
+                                        <span class="input-unit">kWh/day</span>
+                                    </div>
+                                    <span class="field-hint">Check your electricity bill</span>
+                                </div>
+                                <div class="calc-field">
+                                    <label for="res-critical">Critical Load Power</label>
+                                    <div class="input-group">
+                                        <input type="number" id="res-critical" placeholder="e.g., 5" min="0.5" max="50" step="0.5" required>
+                                        <span class="input-unit">kW</span>
+                                    </div>
+                                    <span class="field-hint">Fridge, lights, router, etc.</span>
+                                </div>
+                            </div>
+                            <div class="calc-grid">
+                                <div class="calc-field">
+                                    <label for="res-backup">Desired Backup Time</label>
+                                    <div class="input-group">
+                                        <input type="number" id="res-backup" placeholder="e.g., 6" min="1" max="48" required>
+                                        <span class="input-unit">hours</span>
+                                    </div>
+                                </div>
+                                <div class="calc-field">
+                                    <label for="res-solar">Solar System Installed?</label>
+                                    <div class="toggle-switch-group">
+                                        <label class="toggle-switch">
+                                            <input type="checkbox" id="res-solar">
+                                            <span class="toggle-slider"></span>
+                                        </label>
+                                        <span class="toggle-label">Yes, I have solar</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="calc-section">
+                            <h4>🎯 Primary Goal</h4>
+                            <div class="goal-options">
+                                <label class="goal-option">
+                                    <input type="radio" name="res-goal" value="backup" checked>
+                                    <div class="goal-card">
+                                        <span class="goal-icon">🔒</span>
+                                        <span class="goal-text">Backup Power</span>
+                                    </div>
+                                </label>
+                                <label class="goal-option">
+                                    <input type="radio" name="res-goal" value="savings">
+                                    <div class="goal-card">
+                                        <span class="goal-icon">💰</span>
+                                        <span class="goal-text">Cost Savings</span>
+                                    </div>
+                                </label>
+                                <label class="goal-option">
+                                    <input type="radio" name="res-goal" value="independence">
+                                    <div class="goal-card">
+                                        <span class="goal-icon">🌿</span>
+                                        <span class="goal-text">Energy Independence</span>
+                                    </div>
+                                </label>
+                            </div>
+                        </div>
+                        
+                        <button type="submit" class="calc-submit">
+                            <span class="btn-icon">🧮</span>
+                            Calculate My System
+                        </button>
+                    </form>
+                    
+                    <!-- Commercial Calculator -->
+                    <form class="calc-form" id="commercial-calc">
+                        <div class="calc-section">
+                            <h4>📊 Load Profile</h4>
+                            <div class="calc-grid">
+                                <div class="calc-field">
+                                    <label for="com-peak">Peak Load</label>
+                                    <div class="input-group">
+                                        <input type="number" id="com-peak" placeholder="e.g., 500" min="10" max="10000" required>
+                                        <span class="input-unit">kW</span>
+                                    </div>
+                                    <span class="field-hint">Maximum power demand</span>
+                                </div>
+                                <div class="calc-field">
+                                    <label for="com-critical">Critical Load</label>
+                                    <div class="input-group">
+                                        <input type="number" id="com-critical" placeholder="e.g., 200" min="5" max="5000" required>
+                                        <span class="input-unit">kW</span>
+                                    </div>
+                                    <span class="field-hint">Must-run equipment</span>
+                                </div>
+                            </div>
+                            <div class="calc-grid">
+                                <div class="calc-field">
+                                    <label for="com-backup">Required Backup Time</label>
+                                    <div class="input-group">
+                                        <input type="number" id="com-backup" placeholder="e.g., 4" min="0.5" max="24" step="0.5" required>
+                                        <span class="input-unit">hours</span>
+                                    </div>
+                                </div>
+                                <div class="calc-field">
+                                    <label for="com-grid-limit">Grid Power Limit</label>
+                                    <div class="input-group">
+                                        <input type="number" id="com-grid-limit" placeholder="e.g., 400" min="10" max="10000">
+                                        <span class="input-unit">kW</span>
+                                    </div>
+                                    <span class="field-hint">Contracted capacity (optional)</span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="calc-section">
+                            <h4>💰 Tariff Information</h4>
+                            <div class="calc-grid">
+                                <div class="calc-field">
+                                    <label for="com-day-tariff">Day Tariff</label>
+                                    <div class="input-group">
+                                        <input type="number" id="com-day-tariff" placeholder="e.g., 0.15" min="0.01" max="1" step="0.01">
+                                        <span class="input-unit">$/kWh</span>
+                                    </div>
+                                </div>
+                                <div class="calc-field">
+                                    <label for="com-night-tariff">Night Tariff</label>
+                                    <div class="input-group">
+                                        <input type="number" id="com-night-tariff" placeholder="e.g., 0.08" min="0.01" max="1" step="0.01">
+                                        <span class="input-unit">$/kWh</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="calc-grid">
+                                <div class="calc-field">
+                                    <label for="com-solar">On-site Solar Capacity</label>
+                                    <div class="input-group">
+                                        <input type="number" id="com-solar" placeholder="e.g., 100" min="0" max="5000">
+                                        <span class="input-unit">kWp</span>
+                                    </div>
+                                    <span class="field-hint">Leave 0 if none</span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="calc-section">
+                            <h4>🎯 Primary Goal</h4>
+                            <div class="goal-options commercial-goals">
+                                <label class="goal-option">
+                                    <input type="radio" name="com-goal" value="peak-shaving" checked>
+                                    <div class="goal-card">
+                                        <span class="goal-icon">📉</span>
+                                        <span class="goal-text">Peak Shaving</span>
+                                    </div>
+                                </label>
+                                <label class="goal-option">
+                                    <input type="radio" name="com-goal" value="backup">
+                                    <div class="goal-card">
+                                        <span class="goal-icon">🔒</span>
+                                        <span class="goal-text">Backup Power</span>
+                                    </div>
+                                </label>
+                                <label class="goal-option">
+                                    <input type="radio" name="com-goal" value="arbitrage">
+                                    <div class="goal-card">
+                                        <span class="goal-icon">💹</span>
+                                        <span class="goal-text">Energy Arbitrage</span>
+                                    </div>
+                                </label>
+                                <label class="goal-option">
+                                    <input type="radio" name="com-goal" value="hybrid">
+                                    <div class="goal-card">
+                                        <span class="goal-icon">🔄</span>
+                                        <span class="goal-text">Hybrid Mode</span>
+                                    </div>
+                                </label>
+                            </div>
+                        </div>
+                        
+                        <button type="submit" class="calc-submit">
+                            <span class="btn-icon">🧮</span>
+                            Calculate My System
+                        </button>
+                    </form>
+                </div>
+                
+                <!-- Results Section -->
+                <div class="calc-results" id="calc-results">
+                    <div class="results-header">
+                        <h3>🎯 Your Recommended Solution</h3>
+                        <button class="results-close" id="results-close">×</button>
+                    </div>
+                    
+                    <div class="results-grid">
+                        <div class="result-card primary">
+                            <div class="result-icon">🔋</div>
+                            <div class="result-value" id="result-capacity">--</div>
+                            <div class="result-label">Battery Capacity</div>
+                        </div>
+                        <div class="result-card">
+                            <div class="result-icon">⚡</div>
+                            <div class="result-value" id="result-power">--</div>
+                            <div class="result-label">Inverter Power</div>
+                        </div>
+                        <div class="result-card">
+                            <div class="result-icon">⏱️</div>
+                            <div class="result-value" id="result-backup">--</div>
+                            <div class="result-label">Backup Time</div>
+                        </div>
+                        <div class="result-card">
+                            <div class="result-icon">💰</div>
+                            <div class="result-value" id="result-cost">--</div>
+                            <div class="result-label">Est. System Cost</div>
+                        </div>
+                        <div class="result-card">
+                            <div class="result-icon">📈</div>
+                            <div class="result-value" id="result-savings">--</div>
+                            <div class="result-label">Annual Savings</div>
+                        </div>
+                        <div class="result-card">
+                            <div class="result-icon">📅</div>
+                            <div class="result-value" id="result-payback">--</div>
+                            <div class="result-label">Payback Period</div>
+                        </div>
+                    </div>
+                    
+                    <div class="ai-explanation" id="ai-explanation">
+                        <div class="ai-header">
+                            <span class="ai-icon">🤖</span>
+                            <span>AI Engineer Analysis</span>
+                        </div>
+                        <div class="ai-content" id="ai-content">
+                            <!-- AI explanation will be inserted here -->
+                        </div>
+                    </div>
+                    
+                    <div class="results-actions">
+                        <button class="btn btn-primary" id="download-report">
+                            <span class="btn-icon">📄</span>
+                            Download PDF Report
+                        </button>
+                        <button class="btn btn-outline" id="send-engineer">
+                            <span class="btn-icon">📧</span>
+                            Send to Engineer
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Case Studies -->
+    <section class="section cases" id="cases">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge animate-on-scroll">Success Stories</span>
+                <h2 class="section-title animate-on-scroll">Case Studies</h2>
+                <p class="section-subtitle animate-on-scroll">
+                    Real projects delivering real results
+                </p>
+            </div>
+            
+            <div class="cases-grid">
+                <!-- Case 1: Industrial -->
+                <div class="case-card animate-on-scroll">
+                    <div class="case-image">
+                        <div class="case-icon">🏭</div>
+                        <span class="case-tag">Industrial</span>
+                    </div>
+                    <div class="case-content">
+                        <h3>Manufacturing Plant</h3>
+                        <p>Automotive parts factory with high energy demands and expensive peak charges.</p>
+                        <div class="case-specs">
+                            <div class="case-spec">
+                                <span class="spec-label">Peak Load</span>
+                                <span class="spec-value">800 kW</span>
+                            </div>
+                            <div class="case-spec">
+                                <span class="spec-label">ESS Installed</span>
+                                <span class="spec-value">500 kWh / 250 kW</span>
+                            </div>
+                            <div class="case-spec">
+                                <span class="spec-label">Annual Savings</span>
+                                <span class="spec-value">$65,000</span>
+                            </div>
+                            <div class="case-spec">
+                                <span class="spec-label">Payback</span>
+                                <span class="spec-value">4.2 years</span>
+                            </div>
+                        </div>
+                        <div class="case-result">
+                            <span class="result-badge success">✓ 35% peak demand reduction</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Case 2: Warehouse -->
+                <div class="case-card animate-on-scroll">
+                    <div class="case-image">
+                        <div class="case-icon">📦</div>
+                        <span class="case-tag">Logistics</span>
+                    </div>
+                    <div class="case-content">
+                        <h3>Distribution Warehouse</h3>
+                        <p>Cold storage facility requiring 24/7 power reliability for temperature control.</p>
+                        <div class="case-specs">
+                            <div class="case-spec">
+                                <span class="spec-label">Critical Load</span>
+                                <span class="spec-value">150 kW</span>
+                            </div>
+                            <div class="case-spec">
+                                <span class="spec-label">ESS Installed</span>
+                                <span class="spec-value">300 kWh / 150 kW</span>
+                            </div>
+                            <div class="case-spec">
+                                <span class="spec-label">Backup Time</span>
+                                <span class="spec-value">2 hours</span>
+                            </div>
+                            <div class="case-spec">
+                                <span class="spec-label">Saved Losses</span>
+                                <span class="spec-value">$120k/year</span>
+                            </div>
+                        </div>
+                        <div class="case-result">
+                            <span class="result-badge success">✓ Zero product losses</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Case 3: Office Building -->
+                <div class="case-card animate-on-scroll">
+                    <div class="case-image">
+                        <div class="case-icon">🏢</div>
+                        <span class="case-tag">Commercial</span>
+                    </div>
+                    <div class="case-content">
+                        <h3>Office Building</h3>
+                        <p>Multi-tenant office complex with solar panels and time-of-use tariff optimization.</p>
+                        <div class="case-specs">
+                            <div class="case-spec">
+                                <span class="spec-label">Solar System</span>
+                                <span class="spec-value">200 kWp</span>
+                            </div>
+                            <div class="case-spec">
+                                <span class="spec-label">ESS Installed</span>
+                                <span class="spec-value">400 kWh / 200 kW</span>
+                            </div>
+                            <div class="case-spec">
+                                <span class="spec-label">Self-consumption</span>
+                                <span class="spec-value">92%</span>
+                            </div>
+                            <div class="case-spec">
+                                <span class="spec-label">ROI</span>
+                                <span class="spec-value">5.5 years</span>
+                            </div>
+                        </div>
+                        <div class="case-result">
+                            <span class="result-badge success">✓ LEED certification achieved</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Case 4: Private Home -->
+                <div class="case-card animate-on-scroll">
+                    <div class="case-image">
+                        <div class="case-icon">🏠</div>
+                        <span class="case-tag">Residential</span>
+                    </div>
+                    <div class="case-content">
+                        <h3>Private Residence</h3>
+                        <p>Modern villa with solar panels seeking energy independence and backup protection.</p>
+                        <div class="case-specs">
+                            <div class="case-spec">
+                                <span class="spec-label">Daily Usage</span>
+                                <span class="spec-value">45 kWh</span>
+                            </div>
+                            <div class="case-spec">
+                                <span class="spec-label">ESS Installed</span>
+                                <span class="spec-value">15 kWh / 7 kW</span>
+                            </div>
+                            <div class="case-spec">
+                                <span class="spec-label">Monthly Savings</span>
+                                <span class="spec-value">$180</span>
+                            </div>
+                            <div class="case-spec">
+                                <span class="spec-label">Backup Time</span>
+                                <span class="spec-value">8 hours</span>
+                            </div>
+                        </div>
+                        <div class="case-result">
+                            <span class="result-badge success">✓ 70% grid independence</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="section faq" id="faq">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge animate-on-scroll">Questions</span>
+                <h2 class="section-title animate-on-scroll">Frequently Asked Questions</h2>
+            </div>
+            
+            <div class="faq-grid">
+                <div class="faq-item animate-on-scroll">
+                    <button class="faq-question">
+                        <span>How long do batteries last?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Our LFP (Lithium Iron Phosphate) batteries are designed for 6,000+ cycles at 80% depth of discharge, which translates to 15-20 years of operational life. They come with a 10-year warranty and maintain over 70% capacity throughout the warranty period.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item animate-on-scroll">
+                    <button class="faq-question">
+                        <span>What happens during a power outage?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>The Static Transfer Switch (STS) detects the outage and switches to battery power in less than 10 milliseconds — faster than a light bulb can flicker. Your critical loads continue operating without any interruption.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item animate-on-scroll">
+                    <button class="faq-question">
+                        <span>Can I add solar panels later?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Yes! Our systems are designed for future expansion. You can add solar panels, additional battery modules, or upgrade the inverter at any time. The EMS automatically adapts to new components.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item animate-on-scroll">
+                    <button class="faq-question">
+                        <span>What maintenance is required?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Minimal maintenance is required. The system is self-monitoring and reports any issues automatically. We recommend an annual inspection to check connections, ventilation, and firmware updates. No water, no moving parts, no regular servicing needed.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item animate-on-scroll">
+                    <button class="faq-question">
+                        <span>Is the system safe?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>LFP chemistry is the safest lithium battery technology available — no thermal runaway, no fire risk. Our systems include multiple protection layers: BMS (Battery Management System), fire suppression, overcurrent protection, and isolation monitoring.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item animate-on-scroll">
+                    <button class="faq-question">
+                        <span>How do I monitor the system?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Our cloud-based EMS provides real-time monitoring via web dashboard and mobile app. Track energy flows, battery status, savings, and system health from anywhere. Automated alerts notify you of any events.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact / CTA Section -->
+    <section class="section contact" id="contact">
+        <div class="container">
+            <div class="contact-wrapper">
+                <div class="contact-info animate-on-scroll">
+                    <span class="section-badge">Get Started</span>
+                    <h2 class="contact-title">Ready to Transform Your Energy?</h2>
+                    <p class="contact-subtitle">Our engineers will analyze your requirements and propose the optimal solution. No commitment, no pressure.</p>
+                    
+                    <div class="contact-features">
+                        <div class="contact-feature">
+                            <span class="feature-icon">✓</span>
+                            <span>Free site assessment</span>
+                        </div>
+                        <div class="contact-feature">
+                            <span class="feature-icon">✓</span>
+                            <span>Custom engineering design</span>
+                        </div>
+                        <div class="contact-feature">
+                            <span class="feature-icon">✓</span>
+                            <span>Detailed ROI analysis</span>
+                        </div>
+                        <div class="contact-feature">
+                            <span class="feature-icon">✓</span>
+                            <span>Turnkey installation</span>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-methods">
+                        <a href="mailto:info@kstar-ess.com" class="contact-method">
+                            <span class="method-icon">📧</span>
+                            <span>info@kstar-ess.com</span>
+                        </a>
+                        <a href="tel:+1234567890" class="contact-method">
+                            <span class="method-icon">📞</span>
+                            <span>+1 (234) 567-890</span>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="contact-form-wrapper animate-on-scroll">
+                    <form class="contact-form" id="contact-form">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="contact-name">Name *</label>
+                                <input type="text" id="contact-name" name="name" required placeholder="John Smith">
+                            </div>
+                            <div class="form-group">
+                                <label for="contact-company">Company</label>
+                                <input type="text" id="contact-company" name="company" placeholder="Your Company">
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="contact-email">Email *</label>
+                                <input type="email" id="contact-email" name="email" required placeholder="john@company.com">
+                            </div>
+                            <div class="form-group">
+                                <label for="contact-phone">Phone</label>
+                                <input type="tel" id="contact-phone" name="phone" placeholder="+1 234 567 890">
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="contact-type">Project Type *</label>
+                            <select id="contact-type" name="type" required>
+                                <option value="">Select type...</option>
+                                <option value="residential">Residential (Home / Small Business)</option>
+                                <option value="commercial">Commercial (Office / Retail)</option>
+                                <option value="industrial">Industrial (Factory / Warehouse)</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="contact-message">Message</label>
+                            <textarea id="contact-message" name="message" rows="4" placeholder="Tell us about your project..."></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-full">
+                            <span class="btn-icon">📨</span>
+                            Request Proposal
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <a href="#" class="footer-logo">
+                        <span class="logo-icon">⚡</span>
+                        <span class="logo-text">KSTAR</span>
+                    </a>
+                    <p>Smart energy storage solutions for a sustainable future.</p>
+                </div>
+                
+                <div class="footer-links">
+                    <div class="footer-column">
+                        <h4>Solutions</h4>
+                        <a href="#solutions">Residential</a>
+                        <a href="#solutions">Commercial</a>
+                        <a href="#solutions">Industrial</a>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Company</h4>
+                        <a href="#cases">Case Studies</a>
+                        <a href="#faq">FAQ</a>
+                        <a href="#contact">Contact</a>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Resources</h4>
+                        <a href="#">Documentation</a>
+                        <a href="#">Downloads</a>
+                        <a href="#">Support</a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>© 2026 KSTAR Energy Storage. All rights reserved.</p>
+                <div class="footer-legal">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+</html>

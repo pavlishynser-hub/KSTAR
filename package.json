@@ -1,0 +1,21 @@
+{
+  "name": "kstar-ess",
+  "version": "1.0.0",
+  "description": "KSTAR Energy Storage Solutions - Landing page with AI Calculator",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "dev": "vercel dev",
+    "build": "echo 'Static site - no build required'",
+    "start": "npx serve ."
+  },
+  "keywords": [
+    "energy storage",
+    "ESS",
+    "battery",
+    "KSTAR",
+    "solar"
+  ],
+  "author": "KSTAR",
+  "license": "ISC"
+}
